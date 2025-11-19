@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Matematika SD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+    <!-- DASHBOARD -->
+    <div id="dashboard" class="container fade">
+        <h1 class="title">✨ Kuis Matematika SD ✨</h1>
+        <p class="subtitle">Belajar jadi lebih seru dan menyenangkan!</p>
+
+        <button class="main-btn" onclick="mulaiKuis()">Mulai Kuis</button>
+        <button class="info-btn" onclick="alert('Pilih jawaban yang benar dalam 20 detik per soal!')">Cara Bermain</button>
+        <button class="info-btn" onclick="alert('Kuis lucu ini dibuat untuk membantu siswa belajar matematika dasar!')">Tentang Kuis</button>
+    </div>
+
+    <!-- KUIS -->
+    <div id="quizBox" class="hidden container fade">
+        <div class="quiz-card animate">
+            <h2 id="question" class="question"></h2>
+
+            <div id="options"></div>
+
+            <div class="info-bar">
+                <p>📘 Soal: <span id="current"></span> / 10</p>
+                <p>⏳ Waktu: <span id="timer">20</span>s</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- HASIL -->
+    <div id="resultBox" class="hidden container fade">
+        <div class="result-card animate">
+            <h2 class="result-title">🎉 Hasil Kuis 🎉</h2>
+            <p id="scoreText" class="score-text"></p>
+
+            <button class="main-btn" onclick="location.reload()">Main Lagi</button>
+        </div>
+    </div>
+
+    <!-- SUARA -->
+    <audio id="correctSound" src="correct.wav"></audio>
+    <audio id="wrongSound" src="wrong.wav"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
